@@ -1,0 +1,11 @@
+{
+  "name": "drawing-harness",
+  "displayName": "2D Drawing Harness",
+  "version": "1.0.0",
+  "description": "A4 manufacturing drawing packs from STEP/.sc via SolidCraft, single sheets via SolidCraft or Autodesk Fusion, with gated PDF release.",
+  "suggestedPrompts": [
+    "Check whether the drawing harness can build drawings from this STEP file",
+    "Build the A4 drawing pack for this assembly and show me the gate results",
+    "Verify this drawing PDF against the layout rules"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "jce-drawing-harness": {
+      "command": "uv",
+      "args": [
+        "run",
+        "bin/drawing_harness_mcp.py"
+      ]
+    }
+  }
+}

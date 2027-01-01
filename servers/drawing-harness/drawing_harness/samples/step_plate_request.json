@@ -1,0 +1,15 @@
+{
+  "source": {
+    "source_kind": "step",
+    "name": "ZZ3_005_CH_Chapa_Furos",
+    "path": "path/to/your_part.step",
+    "size_mm": [240.0, 50.0, 10.0],
+    "up_axis": "y",
+    "part_type_code": "CH",
+    "bom_rows": [
+      {"tag": "B1", "id": "ZZ3_005_CH", "descricao": "Chapa com furos", "material": "Chapa 10mm", "dimensoes": "240x50x10", "qtd": 4}
+    ]
+  },
+  "backend": "auto",
+  "export_formats": ["pdf", "dxf"]
+}
