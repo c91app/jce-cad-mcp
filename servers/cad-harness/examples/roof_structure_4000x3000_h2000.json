@@ -1,0 +1,273 @@
+{
+  "name": "roof_structure_4000x3000_h2000",
+  "units": "mm",
+  "detail_level": "detailed",
+  "finish": "Galv",
+  "parametric": true,
+  "parameters": {
+    "span_x": 4000,
+    "span_z": 3000,
+    "base_w": 200,
+    "base_t": 10,
+    "col_back_l": 2190,
+    "col_front_l": 1995,
+    "rafter_l": 3006.6593,
+    "inner_beam_l": "span_x - 130",
+    "slope_deg": 3.814075
+  },
+  "parts": [
+    {
+      "tag": "B1",
+      "name": "Baseplate_BL",
+      "type": "plate",
+      "w": "base_w",
+      "d": "base_w",
+      "h": "base_t",
+      "holes": {
+        "inset": 30,
+        "dia": 14,
+        "count": 4
+      },
+      "finish": "Galv",
+      "x": -60,
+      "y": 0,
+      "z": -60
+    },
+    {
+      "tag": "B2",
+      "name": "Baseplate_BR",
+      "type": "plate",
+      "w": "base_w",
+      "d": "base_w",
+      "h": "base_t",
+      "holes": {
+        "inset": 30,
+        "dia": 14,
+        "count": 4
+      },
+      "finish": "Galv",
+      "x": 3860,
+      "y": 0,
+      "z": -60
+    },
+    {
+      "tag": "B3",
+      "name": "Baseplate_FL",
+      "type": "plate",
+      "w": "base_w",
+      "d": "base_w",
+      "h": "base_t",
+      "holes": {
+        "inset": 30,
+        "dia": 14,
+        "count": 4
+      },
+      "finish": "Galv",
+      "x": -60,
+      "y": 0,
+      "z": 2860
+    },
+    {
+      "tag": "B4",
+      "name": "Baseplate_FR",
+      "type": "plate",
+      "w": "base_w",
+      "d": "base_w",
+      "h": "base_t",
+      "holes": {
+        "inset": 30,
+        "dia": 14,
+        "count": 4
+      },
+      "finish": "Galv",
+      "x": 3860,
+      "y": 0,
+      "z": 2860
+    },
+    {
+      "tag": "C1",
+      "name": "Col_Back_L",
+      "type": "ferrus_profile",
+      "sku": "Tubo 80x80x3 mm",
+      "axis": "y",
+      "length": "col_back_l",
+      "finish": "Galv",
+      "x": 0,
+      "y": "base_t",
+      "z": 0
+    },
+    {
+      "tag": "C2",
+      "name": "Col_Back_R",
+      "type": "ferrus_profile",
+      "sku": "Tubo 80x80x3 mm",
+      "axis": "y",
+      "length": "col_back_l",
+      "finish": "Galv",
+      "x": 3920,
+      "y": "base_t",
+      "z": 0
+    },
+    {
+      "tag": "C3",
+      "name": "Col_Front_L",
+      "type": "ferrus_profile",
+      "sku": "Tubo 80x80x3 mm",
+      "axis": "y",
+      "length": "col_front_l",
+      "finish": "Galv",
+      "x": 0,
+      "y": "base_t",
+      "z": 2920
+    },
+    {
+      "tag": "C4",
+      "name": "Col_Front_R",
+      "type": "ferrus_profile",
+      "sku": "Tubo 80x80x3 mm",
+      "axis": "y",
+      "length": "col_front_l",
+      "finish": "Galv",
+      "x": 3920,
+      "y": "base_t",
+      "z": 2920
+    },
+    {
+      "tag": "R1",
+      "name": "Rafter_Left",
+      "type": "ferrus_profile",
+      "sku": "Tubo 100x50x3 mm",
+      "axis": "z",
+      "length": "rafter_l",
+      "finish": "Galv",
+      "x": 15.0,
+      "y": 2205.5,
+      "z": 0.0,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "R2",
+      "name": "Rafter_Right",
+      "type": "ferrus_profile",
+      "sku": "Tubo 100x50x3 mm",
+      "axis": "z",
+      "length": "rafter_l",
+      "finish": "Galv",
+      "x": 3935.0,
+      "y": 2205.5,
+      "z": 0.0,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "H1",
+      "name": "Header_Back",
+      "type": "ferrus_profile",
+      "sku": "Tubo 100x50x3 mm",
+      "axis": "x",
+      "length": "inner_beam_l",
+      "finish": "Galv",
+      "x": 65.0,
+      "y": 2202.174,
+      "z": 49.8893,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "H2",
+      "name": "Header_Front",
+      "type": "ferrus_profile",
+      "sku": "Tubo 100x50x3 mm",
+      "axis": "x",
+      "length": "inner_beam_l",
+      "finish": "Galv",
+      "x": 65.0,
+      "y": 2005.5,
+      "z": 3000.0,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "P1",
+      "name": "Purlin_Back",
+      "type": "ferrus_profile",
+      "sku": "Tubo 60x40x2 mm",
+      "axis": "x",
+      "length": "inner_beam_l",
+      "finish": "Galv",
+      "x": 65.0,
+      "y": 2194.1918,
+      "z": 770.9553,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "P2",
+      "name": "Purlin_Mid",
+      "type": "ferrus_profile",
+      "sku": "Tubo 60x40x2 mm",
+      "axis": "x",
+      "length": "inner_beam_l",
+      "finish": "Galv",
+      "x": 65.0,
+      "y": 2144.3025,
+      "z": 1519.2942,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "P3",
+      "name": "Purlin_Front",
+      "type": "ferrus_profile",
+      "sku": "Tubo 60x40x2 mm",
+      "axis": "x",
+      "length": "inner_beam_l",
+      "finish": "Galv",
+      "x": 65.0,
+      "y": 2094.4133,
+      "z": 2267.6331,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    },
+    {
+      "tag": "S1",
+      "name": "Roof_Sheet_2mm",
+      "type": "ferrus_profile",
+      "sku": "Chapa 2mm",
+      "axis": "y",
+      "length": "span_x",
+      "width": "rafter_l",
+      "finish": "Galv",
+      "x": 0.0,
+      "y": 2305.4781,
+      "z": 6.6652,
+      "rot_deg": [
+        "slope_deg",
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cad-harness"
+version = "1.0.0"
+description = "Code-enforced 3-stage Autodesk Fusion 3D CAD Harness & MCP Server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cad-harness = "cad_harness.runner:main"
+
+[tool.setuptools.packages.find]
+include = ["cad_harness*"]

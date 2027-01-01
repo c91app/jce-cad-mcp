@@ -1,0 +1,71 @@
+{
+  "name": "ferrus_parametric_frame",
+  "units": "mm",
+  "detail_level": "detailed",
+  "finish": "",
+  "parametric": true,
+  "parameters": {
+    "beam_l": 220,
+    "short_l": "beam_l - 40",
+    "row_pitch": 90,
+    "gusset_t": 8
+  },
+  "parts": [
+    {
+      "name": "Longarina_RHS",
+      "type": "ferrus_profile",
+      "sku": "Tubo 60x40x3 mm",
+      "finish": "Galv",
+      "length": "beam_l",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Travessa_IPE",
+      "type": "ferrus_profile",
+      "sku": "IPE 100",
+      "finish": "",
+      "length": "short_l",
+      "x": "row_pitch",
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Apoio_UPN",
+      "type": "ferrus_profile",
+      "sku": "UPN 100",
+      "finish": "Galv",
+      "length": "short_l",
+      "x": "row_pitch * 2",
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Suporte_Bend",
+      "type": "sheet_metal_bend",
+      "l1": 60,
+      "l2": 50,
+      "t": 2,
+      "r_in": 2,
+      "width": 80,
+      "finish": "Inox",
+      "x": 0,
+      "y": 0,
+      "z": "beam_l + 50"
+    },
+    {
+      "name": "Cartela_Alu",
+      "type": "extrude_profile",
+      "outer": [[0, 0], [100, 0], [100, 30], [40, 80], [0, 80]],
+      "height": "gusset_t",
+      "cutouts": [
+        {"type": "circle", "cx": 30, "cy": 35, "dia": 20}
+      ],
+      "finish": "Aluminio",
+      "x": "row_pitch",
+      "y": 0,
+      "z": "beam_l + 50"
+    }
+  ]
+}

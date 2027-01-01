@@ -1,0 +1,11 @@
+{
+  "name": "cad-harness",
+  "displayName": "Fusion 3D CAD Harness",
+  "version": "1.0.0",
+  "description": "Code-enforced 3-stage Autodesk Fusion 3D CAD harness with Ferrus 762-SKU parametric builders, 3D clash/sketch verification, annotated sheets, and STEP/F3D/DXF exports.",
+  "suggestedPrompts": [
+    "Design a galvanized steel frame 4000x3000x2000 mm in Fusion and verify it",
+    "Convert this dimensioned drawing PNG into a verified parametric Fusion assembly",
+    "Run Stage 3 detail_design to export STEP, F3D, and laser DXF files"
+  ]
+}
