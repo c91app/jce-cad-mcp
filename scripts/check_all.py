@@ -2,7 +2,7 @@
 """Run the standard checks over every server under servers/.
 
 Per server: py_compile all .py files, run its unit tests, and run `doctor --offline`
-when the server provides bin/*.py with a doctor command. Pure stdlib.
+for every bin/*.py CLI that has a doctor command. Pure stdlib.
 """
 from __future__ import annotations
 
@@ -31,9 +31,10 @@ def check_server(path: pathlib.Path) -> bool:
         ok &= run([sys.executable, "-m", "py_compile", *files], path)
     if (path / "tests").is_dir():
         ok &= run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], path)
-    cli = path / "bin" / "fusion_harness.py"
-    if cli.is_file():
-        ok &= run([sys.executable, str(cli), "doctor", "--offline"], path)
+    for cli in sorted((path / "bin").glob("*.py")):
+        # MCP adapters are stdio servers, not CLIs
+        if not cli.stem.endswith("_mcp") and "doctor" in cli.read_text(encoding="utf-8"):
+            ok &= run([sys.executable, str(cli), "doctor", "--offline"], path)
     return ok
 
 

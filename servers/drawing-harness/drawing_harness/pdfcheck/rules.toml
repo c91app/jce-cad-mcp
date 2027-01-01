@@ -1,0 +1,144 @@
+# Drawing rules checked automatically. One entry per rule.
+# level: fail | warn | eye
+#
+# Per-sheet exceptions: [[exception]] with rule, set (PDF stem), sheet, optional text, reason.
+
+[[rule]]
+id = "OUT-01"
+sentence = "No export stamp on any sheet."
+level = "fail"
+check = "stamp"
+
+[[rule]]
+id = "OUT-02"
+sentence = "All sheets are present and in order, matching the printed sheet number."
+level = "fail"
+check = "sheet_order"
+
+[[rule]]
+id = "TXT-01"
+sentence = "No text touches a line."
+level = "fail"
+check = "text_on_line"
+
+[[rule]]
+id = "TXT-02"
+sentence = "Angle text should not touch its own arc."
+level = "warn"
+check = "angle_on_arc"
+
+[[rule]]
+id = "TXT-03"
+sentence = "No text is printed on top of other text."
+level = "fail"
+check = "text_on_text"
+
+[[rule]]
+id = "BRK-01"
+sentence = "A view is broken at most twice; if more breaks are needed, draw the whole part at a scale that fits."
+level = "fail"
+check = "view_breaks"
+params = { max_breaks = 2 }
+
+[[rule]]
+id = "TXT-04"
+sentence = "A dimension number sits outside the part, at least 1 mm clear of its outline; the bore of a ring counts as outside."
+level = "fail"
+check = "number_on_part"
+params = { clear_mm = 1.0 }
+
+[[rule]]
+id = "LAY-01"
+sentence = "Views stay at least 5 mm above the parts table."
+level = "fail"
+check = "view_near_table"
+params = { clear_mm = 5.0 }
+
+[[rule]]
+id = "BAL-01"
+sentence = "No balloon touches a line, text or another balloon."
+level = "fail"
+check = "balloon_clear"
+
+[[rule]]
+id = "DIM-01"
+sentence = "Tube sheets do not dimension the corner radius of the bought section."
+level = "fail"
+check = "tube_radius"
+params = { max_radius_mm = 12.0 }
+
+[[rule]]
+id = "DIM-02"
+sentence = "Equal corner chamfers are written N×45°, without a count."
+level = "fail"
+check = "chamfer_count"
+
+[[rule]]
+id = "DIM-03"
+sentence = "Numbers use a decimal point, not a comma."
+level = "fail"
+check = "decimal_point"
+
+[[rule]]
+id = "DIM-04"
+sentence = "A hole callout shows only the diameter, without a count (⌀13, not 2× ⌀13)."
+level = "fail"
+check = "hole_count"
+
+[[rule]]
+id = "SCL-01"
+sentence = "No enlarged views (2:1 or larger)."
+level = "fail"
+check = "enlarged_scale"
+
+[[rule]]
+id = "EXT-01"
+sentence = "Extension lines do not cross the part."
+level = "warn"
+check = "extension_crosses"
+
+[[rule]]
+id = "TAB-01"
+sentence = "Every size in the parts table DIMENSÕES column is printed on a sheet of that part."
+level = "warn"
+check = "table_sizes"
+
+[[rule]]
+id = "VIS-01"
+sentence = "Can the part be made from this sheet alone?"
+level = "eye"
+
+[[rule]]
+id = "VIS-03"
+sentence = "Bars and rectangular plates with holes dimension end to hole, hole to hole, and last hole to end, not every hole from one end."
+level = "eye"
+
+[[rule]]
+id = "VIS-04"
+sentence = "Flanges: edge view on top with outside diameter and thickness; face view with both diameters, bolt circle radius, hole diameter and hole spacing; small isometric."
+level = "eye"
+
+[[rule]]
+id = "VIS-05"
+sentence = "The view below the face view is first angle: the same edge stays on the same side (check an asymmetric feature)."
+level = "eye"
+
+[[rule]]
+id = "VIS-06"
+sentence = "Arrowheads of a short outside dimension do not meet another dimension's arrows: the longer spans go one line up."
+level = "eye"
+
+[[rule]]
+id = "VIS-07"
+sentence = "Plates with angled cuts: hole height from the top edge; it never sits beside the cut rise as a similar number."
+level = "eye"
+
+[[rule]]
+id = "VIS-08"
+sentence = "Captions are in Portuguese (PORMENOR A, ESCALA 1:1) and the parent view keeps the detail circle and letter."
+level = "eye"
+
+[[rule]]
+id = "VIS-02"
+sentence = "Is anything crowded, ambiguous or hard to read?"
+level = "eye"

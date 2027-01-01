@@ -124,9 +124,9 @@ Each server lives in its own folder under `servers/`, installs on its own, and f
 | Server | Purpose | Status |
 | :--- | :--- | :--- |
 | [`cad-harness`](servers/cad-harness) | Fusion 3D build, verify and detail pipeline | ✅ `v1.0.0` |
+| [`drawing-harness`](servers/drawing-harness) | 2D manufacturing drawings with gated PDF release (SolidCraft, Fusion; Python 3.11+) | ✅ `v1.0.0` |
 | `catalog-bom` | BOM, where-used and steel profile lookup | Planned |
 | `dxf-nesting` | Flat-pattern DXF and nesting plans | Planned |
-| `fusion-drawing` | 2D manufacturing drawings with balloons and BOM tables | Planned |
 | `headless-cad` | Build123d / CadQuery runner and format conversion | Planned |
 
 Details are in the [roadmap](docs/ROADMAP.md).

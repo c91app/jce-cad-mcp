@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drawing-harness"
+version = "1.0.0"
+description = "2D manufacturing drawing harness and MCP server for SolidCraft and Autodesk Fusion"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["drawing_harness*"]
+
+[tool.setuptools.package-data]
+drawing_harness = ["data/*.scdwgt", "pdfcheck/rules.toml", "samples/*.json"]

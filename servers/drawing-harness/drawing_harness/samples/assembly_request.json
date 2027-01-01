@@ -1,0 +1,20 @@
+{
+  "source": {
+    "source_kind": "fusion",
+    "name": "ZZ2_FR000_MONT_Estrutura",
+    "fusion_doc_ref": "ZZ2_FR000_MONT_Estrutura",
+    "size_mm": [1500.0, 1500.0, 3000.0],
+    "up_axis": "z",
+    "part_type_code": "MONT",
+    "bom_rows": [
+      {"tag": "P1", "id": "ZZ2_FR001_TU", "descricao": "Coluna Principal", "material": "Tubo 100x100x4 mm", "dimensoes": "3000", "qtd": 4},
+      {"tag": "P2", "id": "ZZ2_FR002_TU", "descricao": "Travessa Superior", "material": "Tubo 100x50x3 mm", "dimensoes": "1500", "qtd": 4},
+      {"tag": "P3", "id": "ZZ2_FR003_TU", "descricao": "Travessa Intermedia", "material": "Tubo 80x40x3 mm", "dimensoes": "1500", "qtd": 4},
+      {"tag": "P4", "id": "ZZ2_FR004_CH", "descricao": "Placa Base", "material": "Chapa 10mm", "dimensoes": "250x250x10", "qtd": 4},
+      {"tag": "P5", "id": "ZZ2_FR005_CH", "descricao": "Cartela Reforco", "material": "Chapa 8mm", "dimensoes": "150x150x8", "qtd": 8}
+    ]
+  },
+  "backend": "auto",
+  "require_balloons": false,
+  "export_formats": ["pdf", "dwg"]
+}
