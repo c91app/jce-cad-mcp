@@ -79,6 +79,12 @@ class TestGlobalParametersAndSheet(unittest.TestCase):
             })
 
     def test_engineering_sheet_renders_valid_png_locally(self):
+        rasterizer = sheet_renderer.find_svg_rasterizer()
+        if rasterizer["kind"] is None:
+            self.skipTest("no rsvg-convert or headless browser on this machine")
+        expected_renderer = (
+            "rsvg-convert" if rasterizer["kind"] == "rsvg-convert" else f"headless-{rasterizer['name']}"
+        )
         with open(PARAM_FRAME_SPEC, encoding="utf-8") as f:
             spec = json.load(f)
         resolved = validator.resolve_and_validate_spec(spec)
@@ -107,7 +113,7 @@ class TestGlobalParametersAndSheet(unittest.TestCase):
             info = sheet_renderer.render_engineering_sheet(
                 resolved, fake_build, out_png, shot_png_path=shot, verify_summary=fake_verify
             )
-            self.assertEqual(info["renderer"], "rsvg-convert")
+            self.assertEqual(info["renderer"], expected_renderer)
             self.assertTrue(os.path.isfile(out_png))
             self.assertGreater(info["size_bytes"], 5000)
             with open(out_png, "rb") as f:

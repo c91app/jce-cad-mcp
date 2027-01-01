@@ -63,7 +63,7 @@ class TestPathPortability(unittest.TestCase):
     def test_resolve_addin_dir_darwin_and_win32(self) -> None:
         mac_dir = runner.resolve_addin_dir(platform="darwin")
         self.assertIn("Autodesk Fusion", mac_dir)
-        self.assertTrue(mac_dir.endswith(os.path.join("API", "AddIns")))
+        self.assertTrue(mac_dir.endswith("API/AddIns"))
 
         with mock.patch.dict(os.environ, {"APPDATA": r"C:\Users\Test\AppData\Roaming"}):
             win_dir = runner.resolve_addin_dir(platform="win32")
