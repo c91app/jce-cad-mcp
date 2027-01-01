@@ -1,7 +1,7 @@
 # DEVLOG
 
 **Created:** 2027-01-01 16:38 +0000
-**Last updated:** 2027-01-01 16:38 +0000
+**Last updated:** 2027-01-01 19:54 +0000
 
 Work log, newest entry first.
 
@@ -15,6 +15,13 @@ Entry format:
 - **FILES:**
 - **NEXT:**
 ```
+
+## 2027-01-01 19:54 (+0000): checks for private data and MCP contract tests
+- **WHAT:** `check_all.py` now scans for private data and runs MCP contract tests through `uv`; `uv.lock` ignored.
+- **WHY:** Leak scans were done by hand, local runs skipped tests that CI runs, and a lock file was staged by mistake.
+- **HOW:** Tests first for the scan, then `python3 scripts/check_all.py`.
+- **FILES:** `scripts/check_public.py`, `scripts/tests/`, `scripts/check_all.py`, `.gitignore`
+- **NEXT:** Commit, push and confirm CI.
 
 ## 2027-01-01 17:00 (+0000): drawing-harness added and reviewed before publishing
 - **WHAT:** Added `servers/drawing-harness`; listed it in the root README and roadmap.
