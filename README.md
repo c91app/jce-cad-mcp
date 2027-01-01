@@ -1,4 +1,4 @@
-# mcp-servers
+# cad-mcp-server
 
 A monorepo of small, bounded, code-enforced **MCP servers** (Model Context Protocol) that work with Antigravity, Claude Code, Cursor, and any other MCP client.
 
@@ -17,8 +17,8 @@ More servers are planned (catalog/BOM database, DXF nesting, 2D drawings). See [
 Prerequisites: Python 3.10+ and [`uv`](https://docs.astral.sh/uv/). Each server's README lists anything extra (for `cad-harness`: Autodesk Fusion with the Fusion MCP Add-in on `localhost:9100`).
 
 ```bash
-git clone https://github.com/c91app/mcp-servers.git
-cd mcp-servers/servers/cad-harness
+git clone https://github.com/c91app/cad-mcp-server.git
+cd cad-mcp-server/servers/cad-harness
 
 python3 bin/fusion_harness.py doctor            # Windows PowerShell: python bin\fusion_harness.py doctor
 ```
