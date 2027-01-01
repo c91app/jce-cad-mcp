@@ -1,6 +1,6 @@
 """Stage 1 Fusion Runtime (`build_design`): real py_compile-checked Fusion Python script.
 
-Injected with `SPEC_JSON` by `tools/cad_harness/compiler.py` before execution inside Fusion.
+Injected with `SPEC_JSON` by `cad_harness/compiler.py` before execution inside Fusion.
 Implements:
 - All 11 standard Ferrus shapes (CHS, RHS, SHS, FLAT_BAR, ROUND_BAR, SQUARE_BAR, ANGLE, TEE,
   BEAM, UPN, CHANNEL_U, SHEET) + open `extrude_profile` + legacy `plate`/`block`/`sheet_metal_bend`

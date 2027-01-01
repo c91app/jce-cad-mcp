@@ -1,0 +1,82 @@
+{
+  "name": "smoke_7parts",
+  "material": "Steel",
+  "volume_tolerance_cm3": 0.25,
+  "parts": [
+    {
+      "name": "Plate_1",
+      "type": "plate",
+      "w": 10.0,
+      "d": 10.0,
+      "h": 1.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "holes": {"inset": 1.0, "dia": 0.8}
+    },
+    {
+      "name": "Plate_2",
+      "type": "plate",
+      "w": 8.0,
+      "d": 6.0,
+      "h": 0.8,
+      "x": 12.0,
+      "y": 0.0,
+      "z": 0.0,
+      "holes": {"inset": 1.0, "dia": 0.6}
+    },
+    {
+      "name": "Plate_3",
+      "type": "plate",
+      "w": 12.0,
+      "d": 8.0,
+      "h": 1.2,
+      "x": 22.0,
+      "y": 0.0,
+      "z": 0.0,
+      "holes": {"inset": 1.2, "dia": 1.0}
+    },
+    {
+      "name": "Block_1",
+      "type": "block",
+      "w": 4.0,
+      "d": 4.0,
+      "h": 4.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 14.0
+    },
+    {
+      "name": "Block_2",
+      "type": "block",
+      "w": 5.0,
+      "d": 3.0,
+      "h": 2.0,
+      "x": 6.0,
+      "y": 0.0,
+      "z": 14.0
+    },
+    {
+      "name": "Block_3",
+      "type": "block",
+      "w": 3.0,
+      "d": 3.0,
+      "h": 6.0,
+      "x": 13.0,
+      "y": 0.0,
+      "z": 14.0
+    },
+    {
+      "name": "SheetMetal_Bend",
+      "type": "sheet_metal_bend",
+      "l1": 6.0,
+      "l2": 5.0,
+      "t": 0.2,
+      "r_in": 0.2,
+      "width": 8.0,
+      "x": 20.0,
+      "y": 0.0,
+      "z": 14.0
+    }
+  ]
+}

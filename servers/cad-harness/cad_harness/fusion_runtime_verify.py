@@ -1,6 +1,6 @@
 """Stage 2 Fusion Runtime (`verify_design`): read-only deep engineering audit.
 
-Injected with `SPEC_JSON` by `tools/cad_harness/compiler.py` before execution inside Fusion.
+Injected with `SPEC_JSON` by `cad_harness/compiler.py` before execution inside Fusion.
 Audits:
 1. World-space proxy bodies (`root.allOccurrences`) with world bboxes, volumes, masses, materials, appearances
 2. 3D interference / collisions (`design.analyzeInterference`, flush faces excluded, >= 1e-4 cm^3 hard clash)

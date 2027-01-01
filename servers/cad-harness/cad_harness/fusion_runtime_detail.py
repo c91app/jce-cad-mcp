@@ -1,6 +1,6 @@
 """Stage 3 Fusion Runtime (`detail_design`): post-build detailing & fabrication release exports.
 
-Injected with `SPEC_JSON` by `tools/cad_harness/compiler.py` before execution inside Fusion.
+Injected with `SPEC_JSON` by `cad_harness/compiler.py` before execution inside Fusion.
 Performs:
 1. Optional idempotent equal-distance edge chamfers on eligible solid bodies (skipping thin walls & already-chamfered occurrences).
 2. Assembly + optional per-part `.step` exports (`ExportManager.createSTEPExportOptions`).

@@ -52,7 +52,7 @@ DEFAULT_SRC = os.environ.get(
     "FUSION_MCP_SRC",
     os.path.join(REPO_ROOT, "exports", "FusionMCPSample", ADDIN_NAME),
 )
-SMOKE_DIR = os.path.join(REPO_ROOT, "tools", "fusion_smoke_test")
+SMOKE_DIR = os.path.join(REPO_ROOT, "examples", "smoke")
 SMOKE_SPEC = os.path.join(SMOKE_DIR, "smoke_7parts.json")
 SHOWCASE_SPEC = os.path.join(SMOKE_DIR, "ferrus_showcase.json")
 DETAILED_SPEC = os.path.join(SMOKE_DIR, "ferrus_detailed.json")

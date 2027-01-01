@@ -276,7 +276,7 @@ def build_engineering_sheet_svg(
 
     # Footer
     fy = height - 20
-    svg.append(f'<text x="32" y="{fy}" class="mono" font-size="11" fill="#64748b">Generated locally by tools/cad_harness/sheet_renderer.py (zero external CDNs)</text>')
+    svg.append(f'<text x="32" y="{fy}" class="mono" font-size="11" fill="#64748b">Generated locally by cad_harness/sheet_renderer.py (zero external CDNs)</text>')
     svg.append(f'<text x="1368" y="{fy}" text-anchor="end" class="mono" font-size="11" fill="#64748b">TOTAL MASS: {total_mass:.3f} kg  |  {len(parts)} PARTS</text>')
     svg.append("</svg>")
     return "\n".join(svg) + "\n"

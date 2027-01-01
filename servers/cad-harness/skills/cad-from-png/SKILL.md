@@ -5,7 +5,7 @@ description: Convert a dimensioned 2D technical drawing or sketch PNG into a val
 
 # `/cad-from-png` — Dimensioned Drawing PNG to Verified 3D CAD
 
-Use this workflow whenever the user provides a **PNG / PDF technical drawing or dimensioned sketch** and wants it built in Autodesk Fusion using `tools/cad_harness/`.
+Use this workflow whenever the user provides a **PNG / PDF technical drawing or dimensioned sketch** and wants it built in Autodesk Fusion using `cad_harness/`.
 
 ## Hard Rules
 

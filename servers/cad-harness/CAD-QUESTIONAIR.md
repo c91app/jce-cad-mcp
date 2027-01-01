@@ -3,7 +3,7 @@
 **Criado:** 2026-12-31 19:09 (+0000)
 **Ultima atualizacao:** 2027-01-01 02:08 (+0000)
 
-Generic intake checklist for designing **any metal structure, frame, skid, guard, bracket, or sheet-metal assembly** in Autodesk Fusion via `tools/fusion_harness.py`.
+Generic intake checklist for designing **any metal structure, frame, skid, guard, bracket, or sheet-metal assembly** in Autodesk Fusion via `bin/fusion_harness.py`.
 Copy the form below, fill only what applies, and leave the rest blank to use defaults or let the agent ask.
 
 ---

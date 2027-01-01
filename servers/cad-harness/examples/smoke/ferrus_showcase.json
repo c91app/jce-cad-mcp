@@ -1,0 +1,143 @@
+{
+  "name": "ferrus_showcase",
+  "units": "mm",
+  "finish": "",
+  "parametric": true,
+  "wbs_check": false,
+  "parts": [
+    {
+      "name": "Tubo_CHS",
+      "type": "ferrus_profile",
+      "sku": "Tubo Ø48.3x3.2 mm",
+      "finish": "Inox",
+      "length": 200,
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Tubo_RHS",
+      "type": "ferrus_profile",
+      "sku": "Tubo 60x40x3 mm",
+      "finish": "Galv",
+      "length": 200,
+      "x": 80,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Tubo_SHS",
+      "type": "ferrus_profile",
+      "sku": "Tubo 40x40x2 mm",
+      "finish": "",
+      "length": 200,
+      "x": 150,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Barra_Chata",
+      "type": "ferrus_profile",
+      "sku": "Barra Chata 50x6 mm",
+      "finish": "Aluminio",
+      "length": 200,
+      "x": 220,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Barra_Redonda",
+      "type": "ferrus_profile",
+      "sku": "Barra Redonda Ø20 mm",
+      "finish": "Inox",
+      "length": 200,
+      "x": 300,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Barra_Quadrada",
+      "type": "ferrus_profile",
+      "sku": "Barra Quadrada 20x20 mm",
+      "finish": "",
+      "length": 200,
+      "x": 350,
+      "y": 0,
+      "z": 0
+    },
+    {
+      "name": "Cantoneira_L",
+      "type": "ferrus_profile",
+      "sku": "Cantoneira 50x50x5 mm",
+      "finish": "Galv",
+      "length": 200,
+      "x": 0,
+      "y": 0,
+      "z": 260
+    },
+    {
+      "name": "Barra_T",
+      "type": "ferrus_profile",
+      "sku": "Barra T 40x5 mm",
+      "finish": "",
+      "length": 200,
+      "x": 80,
+      "y": 0,
+      "z": 260
+    },
+    {
+      "name": "Viga_IPE",
+      "type": "ferrus_profile",
+      "sku": "IPE 100",
+      "finish": "",
+      "length": 200,
+      "x": 150,
+      "y": 0,
+      "z": 260
+    },
+    {
+      "name": "Viga_UPN",
+      "type": "ferrus_profile",
+      "sku": "UPN 100",
+      "finish": "Galv",
+      "length": 200,
+      "x": 240,
+      "y": 0,
+      "z": 260
+    },
+    {
+      "name": "Calha_U",
+      "type": "ferrus_profile",
+      "sku": "Calha U 28x32x28x2 mm",
+      "finish": "Inox",
+      "length": 200,
+      "x": 320,
+      "y": 0,
+      "z": 260
+    },
+    {
+      "name": "Chapa_Alu",
+      "type": "ferrus_profile",
+      "sku": "Chapa 3mm",
+      "finish": "Aluminio",
+      "length": 120,
+      "width": 80,
+      "x": 0,
+      "y": 0,
+      "z": 520
+    },
+    {
+      "name": "Gusset_Custom",
+      "type": "extrude_profile",
+      "outer": [[0, 0], [100, 0], [100, 30], [40, 80], [0, 80]],
+      "height": 8,
+      "cutouts": [
+        {"type": "circle", "cx": 30, "cy": 35, "dia": 20}
+      ],
+      "finish": "",
+      "x": 160,
+      "y": 0,
+      "z": 520
+    }
+  ]
+}
