@@ -15,7 +15,7 @@ Run `python3 scripts/check_all.py` before committing. CI runs the same script.
 
 ### Issue tracker
 
-Issues live in GitHub Issues for `c91app/cad-mcp-server` (uses the `gh` CLI). See `docs/agents/issue-tracker.md`.
+Issues live in GitHub Issues for `c91app/jce-cad-mcp` (uses the `gh` CLI). See `docs/agents/issue-tracker.md`.
 
 ### Domain docs
 
